@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Grindline Supply — Minimal Skatewear</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand">Grindline Supply</a>
+      <nav class="main-nav">
+        <a href="index.html">Home</a>
+        <a href="hoodies.html">Hoodies</a>
+        <a href="tees.html">Tees</a>
+        <a href="pants.html">Pants</a>
+        <a href="accessories.html">Accessories</a>
+        <a href="lookbook.html">Lookbook</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="hero-inner">
+      <h1>Minimal Gear. Maximum Style.</h1>
+      <p>Skatewear essentials built for the streets.</p>
+      <a class="btn" href="hoodies.html">Shop Hoodies</a>
+    </div>
+  </section>
+
+  <main class="container">
+    <h2>Featured Products</h2>
+    <div class="grid">
+      <article class="card">
+        <img src="https://via.placeholder.com/400x500/111111/ffffff?text=Core+Hoodie+Blackout" alt="Core Hoodie — Blackout">
+        <h3>Core Hoodie – Blackout</h3><p>$65</p>
+      </article>
+      <article class="card">
+        <img src="https://via.placeholder.com/400x500/39ff14/111111?text=Core+Hoodie+Green" alt="Core Hoodie — Electric Green">
+        <h3>Core Hoodie – Electric Green</h3><p>$65</p>
+      </article>
+      <article class="card">
+        <img src="https://via.placeholder.com/400x500/ffffff/111111?text=Signature+Tee+White" alt="Signature Tee — White">
+        <h3>Signature Tee – White Logo</h3><p>$30</p>
+      </article>
+      <article class="card">
+        <img src="https://via.placeholder.com/400x500/555555/ffffff?text=Signature+Tee+Graphite" alt="Signature Tee — Graphite">
+        <h3>Signature Tee – Graphite Grey</h3><p>$30</p>
+      </article>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>© <span id="year"></span> Grindline Supply. All rights reserved.</p>
+    </div>
+  </footer>
+  <script src="app.js"></script>
+</body>
+</html>
+<!DOCTYPE html><html lang="en"><head>
+<meta charset="UTF-8" /><meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Hoodies — Grindline Supply</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css" />
+</head><body>
+<header class="site-header"><div class="container header-inner">
+<a href="index.html" class="brand">Grindline Supply</a>
+<nav class="main-nav">
+  <a href="index.html">Home</a><a href="hoodies.html">Hoodies</a><a href="tees.html">Tees</a>
+  <a href="pants.html">Pants</a><a href="accessories.html">Accessories</a>
+  <a href="lookbook.html">Lookbook</a><a href="about.html">About</a><a href="contact.html">Contact</a>
+</nav></div></header>
+<main class="container"><h1>Hoodies</h1><div class="grid">
+  <article class="card">
+    <img src="https://via.placeholder.com/400x500/111111/ffffff?text=Core+Hoodie+Blackout" alt="Core Hoodie — Blackout">
+    <h3>Core Hoodie – Blackout</h3><p>$65</p>
+  </article>
+  <article class="card">
+    <img src="https://via.placeholder.com/400x500/39ff14/111111?text=Core+Hoodie+Green" alt="Core Hoodie — Electric Green">
+    <h3>Core Hoodie – Electric Green</h3><p>$65</p>
+  </article>
+</div></main>
+<footer class="site-footer"><div class="container"><p>© <span id="year"></span> Grindline Supply.</p></div></footer>
+<script src="app.js"></script></body></html>
+<!DOCTYPE html><html lang="en"><head>
+<meta charset="UTF-8" /><meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Tees — Grindline Supply</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css" />
+</head><body>
+<header class="site-header"><div class="container header-inner">
+<a href="index.html" class="brand">Grindline Supply</a>
+<nav class="main-nav">
+  <a href="index.html">Home</a><a href="hoodies.html">Hoodies</a><a href="tees.html">Tees</a>
+  <a href="pants.html">Pants</a><a href="accessories.html">Accessories</a>
+  <a href="lookbook.html">Lookbook</a><a href="about.html">About</a><a href="contact.html">Contact</a>
+</nav></div></header>
+<main class="container"><h1>Tees</h1><div class="grid">
+  <article class="card">
+    <img src="https://via.placeholder.com/400x500/ffffff/111111?text=Signature+Tee+White" alt="Signature Tee — White">
+    <h3>Signature Tee – White Logo</h3><p>$30</p>
+  </article>
+  <article class="card">
+    <img src="https://via.placeholder.com/400x500/555555/ffffff?text=Signature+Tee+Graphite" alt="Signature Tee — Graphite">
+    <h3>Signature Tee – Graphite Grey</h3><p>$30</p>
+  </article>
+</div></main>
+<footer class="site-footer"><div class="container"><p>© <span id="year"></span> Grindline Supply.</p></div></footer>
+<script src="app.js"></script></body></html>
+<!DOCTYPE html><html lang="en"><head>
+<meta charset="UTF-8" /><meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Pants — Grindline Supply</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css" />
+</head><body>
+<header class="site-header"><div class="container header-inner">
+<a href="index.html" class="brand">Grindline Supply</a>
+<nav class="main-nav">
+  <a href="index.html">Home</a><a href="hoodies.html">Hoodies</a><a href="tees.html">Tees</a>
+  <a href="pants.html">Pants</a><a href="accessories.html">Accessories</a>
+  <a href="lookbook.html">Lookbook</a><a href="about.html">About</a><a href="contact.html">Contact</a>
+</nav></div></header>
+<main class="container"><h1>Pants</h1><div class="grid">
+  <article class="card">
+    <img src="https://via.placeholder.com/400x500/333333/ffffff?text=Tapered+Cargo+Asphalt" alt="Tapered Cargo — Asphalt">
+    <h3>Tapered Cargo – Asphalt</h3><p>$55</p>
+  </article>
+  <article class="card">
+    <img src="https://via.placeholder.com/400x500/ddd6c1/111111?text=Loose+Fit+Chinos+Stone" alt="Loose Fit Chinos — Stone">
+    <h3>Loose Fit Chinos – Stone Beige</h3><p>$55</p>
+  </article>
+</div></main>
+<footer class="site-footer"><div class="container"><p>© <span id="year"></span> Grindline Supply.</p></div></footer>
+<script src="app.js"></script></body></html>
+<!DOCTYPE html><html lang="en"><head>
+<meta charset="UTF-8" /><meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Accessories — Grindline Supply</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css" />
+</head><body>
+<header class="site-header"><div class="container header-inner">
+<a href="index.html" class="brand">Grindline Supply</a>
+<nav class="main-nav">
+  <a href="index.html">Home</a><a href="hoodies.html">Hoodies</a><a href="tees.html">Tees</a>
+  <a href="pants.html">Pants</a><a href="accessories.html">Accessories</a>
+  <a href="lookbook.html">Lookbook</a><a href="about.html">About</a><a href="contact.html">Contact</a>
+</nav></div></header>
+<main class="container"><h1>Accessories</h1><div class="grid">
+  <article class="card">
+    <img src="https://via.placeholder.com/400x500/111111/ffffff?text=Skater+Beanie+Black" alt="Skater Beanie — Jet Black">
+    <h3>Skater Beanie – Jet Black</h3><p>$20</p>
+  </article>
+  <article class="card">
+    <img src="https://via.placeholder.com/400x500/ffffff/111111?text=Flatbill+Cap+Whiteout" alt="Flatbill Cap — Whiteout">
+    <h3>Flatbill Cap – Whiteout</h3><p>$25</p>
+  </article>
+</div></main>
+<footer class="site-footer"><div class="container"><p>© <span id="year"></span> Grindline Supply.</p></div></footer>
+<script src="app.js"></script></body></html>
+<!DOCTYPE html><html lang="en"><head>
+<meta charset="UTF-8" /><meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Lookbook — Grindline Supply</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css" />
+</head><body>
+<header class="site-header"><div class="container header-inner">
+<a href="index.html" class="brand">Grindline Supply</a>
+<nav class="main-nav">
+  <a href="index.html">Home</a><a href="hoodies.html">Hoodies</a><a href="tees.html">Tees</a>
+  <a href="pants.html">Pants</a><a href="accessories.html">Accessories</a>
+  <a href="lookbook.html">Lookbook</a><a href="about.html">About</a><a href="contact.html">Contact</a>
+</nav></div></header>
+<main class="container">
+  <h1>Lookbook</h1>
+  <p>Style inspiration from the Grindline community. Skaters, streets, and culture — this is our vibe.</p>
+  <div class="grid">
+    <div class="card"><img src="https://via.placeholder.com/500x600/111111/ffffff?text=Street+Shot+1" alt="Street shot 1"></div>
+    <div class="card"><img src="https://via.placeholder.com/500x600/39ff14/111111?text=Street+Shot+2" alt="Street shot 2"></div>
+    <div class="card"><img src="https://via.placeholder.com/500x600/ffffff/111111?text=Street+Shot+3" alt="Street shot 3"></div>
+  </div>
+</main>
+<footer class="site-footer"><div class="container"><p>© <span id="year"></span> Grindline Supply.</p></div></footer>
+<script src="app.js"></script></body></html>
+<!DOCTYPE html><html lang="en"><head>
+<meta charset="UTF-8" /><meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>About — Grindline Supply</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css" />
+</head><body>
+<header class="site-header"><div class="container header-inner">
+<a href="index.html" class="brand">Grindline Supply</a>
+<nav class="main-nav">
+  <a href="index.html">Home</a><a href="hoodies.html">Hoodies</a><a href="tees.html">Tees</a>
+  <a href="pants.html">Pants</a><a href="accessories.html">Accessories</a>
+  <a href="lookbook.html">Lookbook</a><a href="about.html">About</a><a href="contact.html">Contact</a>
+</nav></div></header>
+<main class="container">
+  <h1>About Grindline Supply</h1>
+  <p>Born from the streets, Grindline Supply creates minimal skatewear built to last.
+  Our mission is simple: <strong>gear that feels effortless, looks sharp, and holds up to the grind.</strong></p>
+  <p>Designed for skaters, by skaters — we fuse comfort, durability, and style.
+  Every piece is built for movement, whether you’re pushing through the city or chilling with the crew.</p>
+</main>
+<footer class="site-footer"><div class="container"><p>© <span id="year"></span> Grindline Supply.</p></div></footer>
+<script src="app.js"></script></body></html>
+<!DOCTYPE html><html lang="en"><head>
+<meta charset="UTF-8" /><meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Contact — Grindline Supply</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css" />
+</head><body>
+<header class="site-header"><div class="container header-inner">
+<a href="index.html" class="brand">Grindline Supply</a>
+<nav class="main-nav">
+  <a href="index.html">Home</a><a href="hoodies.html">Hoodies</a><a href="tees.html">Tees</a>
+  <a href="pants.html">Pants</a><a href="accessories.html">Accessories</a>
+  <a href="lookbook.html">Lookbook</a><a href="about.html">About</a><a href="contact.html">Contact</a>
+</nav></div></header>
+<main class="container">
+  <h1>Contact Us</h1>
+  <p>Have a question or want to collaborate? Reach out to us:</p>
+  <ul>
+    <li>Email: <a href="mailto:support@grindlinesupply.com">support@grindlinesupply.com</a></li>
+    <li>Instagram: <a href="#">@grindlinesupply</a></li>
+    <li>Location: Salt Lake City, UT</li>
+  </ul>
+  <form class="contact-form" name="contact" method="POST" data-netlify="true" netlify-honeypot="bot-field" action="/thank-you.html">
+    <input type="hidden" name="form-name" value="contact">
+    <p class="hidden"><label>Don’t fill this out: <input name="bot-field"></label></p>
+
+    <label for="name">Name</label>
+    <input id="name" name="name" type="text" required>
+
+    <label for="email">Email</label>
+    <input id="email" name="email" type="email" required>
+
+    <label for="message">Message</label>
+    <textarea id="message" name="message" rows="4" required></textarea>
+
+    <button type="submit" class="btn">Send</button>
+  </form>
+</main>
+<footer class="site-footer"><div class="container"><p>© <span id="year"></span> Grindline Supply.</p></div></footer>
+<script src="app.js"></script></body></html>
+body {margin:0; font-family:'Inter',sans-serif; background:#fff; color:#111;}
+.container {max-width:1200px; margin:0 auto; padding:1rem;}
+.site-header {background:#fff; border-bottom:1px solid #ddd; position:sticky; top:0; z-index:10;}
+.header-inner {display:flex; justify-content:space-between; align-items:center;}
+.brand {font-weight:700; font-size:1.2rem; color:#111; text-decoration:none;}
+.main-nav {display:flex; gap:1rem; align-items:center;}
+.main-nav a {color:#111; text-decoration:none; font-weight:600;}
+.hero {background:#111; color:#fff; text-align:center; padding:5rem 1rem;}
+.hero .btn {background:#39ff14; color:#111; padding:1rem 2rem; text-decoration:none; font-weight:700; display:inline-block; margin-top:1rem; border-radius:4px;}
+.grid {display:grid; grid-template-columns:repeat(auto-fill,minmax(250px,1fr)); gap:1rem; margin-top:2rem;}
+.card {border:1px solid #eee; border-radius:6px; padding:1rem; text-align:center; background:#fff;}
+.card img {max-width:100%; border-radius:4px;}
+.card h3 {margin:0.5rem 0;}
+.site-footer {background:#111; color:#fff; text-align:center; padding:2rem 1rem; margin-top:2rem;}
+/* Contact form */
+.contact-form {display:flex; flex-direction:column; gap:0.75rem; margin-top:1rem; max-width:600px;}
+.contact-form input, .contact-form textarea {padding:0.75rem; border:1px solid #ccc; border-radius:4px; font-family:inherit;}
+.contact-form .btn {background:#39ff14; border:none; font-weight:700; cursor:pointer; padding:0.9rem 1.2rem; border-radius:4px;}
+.hidden {display:none;}
+document.getElementById("year").textContent = new Date().getFullYear();
+<!DOCTYPE html><html lang="en"><head>
+<meta charset="utf-8" /><meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>404 — Not Found</title>
+<link rel="stylesheet" href="styles.css" />
+</head><body>
+<header class="site-header"><div class="container header-inner"><a class="brand" href="index.html">Grindline Supply</a></div></header>
+<main class="container"><h1>Page not found</h1><p class="muted">Kickflip back to the <a href="index.html">home page</a>.</p></main>
+<footer class="site-footer"><div class="container"><p>© <span id="year"></span> Grindline Supply.</p></div></footer>
+<script>document.getElementById("year").textContent = new Date().getFullYear();</script>
+</body></html>
+<!DOCTYPE html><html lang="en"><head>
+<meta charset="utf-8" /><meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Thanks — Grindline Supply</title>
+<link rel="stylesheet" href="styles.css" />
+</head><body>
+<header class="site-header"><div class="container header-inner"><a class="brand" href="index.html">Grindline Supply</a></div></header>
+<main class="container"><h1>Thanks!</h1><p>We got your message and will hit you back soon.</p><p><a class="btn" href="index.html">Back to Home</a></p></main>
+<footer class="site-footer"><div class="container"><p>© <span id="year"></span> Grindline Supply.</p></div></footer>
+<script>document.getElementById("year").textContent = new Date().getFullYear();</script>
+</body></html>
+<!DOCTYPE html><html lang="en"><head>
+<meta charset="utf-8" /><meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Thanks — Grindline Supply</title>
+<link rel="stylesheet" href="styles.css" />
+</head><body>
+<header class="site-header"><div class="container header-inner"><a class="brand" href="index.html">Grindline Supply</a></div></header>
+<main class="container"><h1>Thanks!</h1><p>We got your message and will hit you back soon.</p><p><a class="btn" href="index.html">Back to Home</a></p></main>
+<footer class="site-footer"><div class="container"><p>© <span id="year"></span> Grindline Supply.</p></div></footer>
+<script>document.getElementById("year").textContent = new Date().getFullYear();</script>
+</body></html>
